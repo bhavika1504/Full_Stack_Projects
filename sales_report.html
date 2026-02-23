@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sales Report</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1 class="title">📊 Sales Report</h1>
+
+    <form method="GET" class="filters">
+        <label>Start Date: 
+            <input type="date" name="start_date" value="<?= htmlspecialchars($start_date) ?>" min="<?= $min_date ?>" max="<?= $max_date ?>">
+        </label>
+        <label>End Date: 
+            <input type="date" name="end_date" value="<?= htmlspecialchars($end_date) ?>" min="<?= $min_date ?>" max="<?= $max_date ?>">
+        </label>
+        <label>Menu Item:
+            <select name="menu_id">
+                <option value="">All</option>
+                <?php foreach ($menu_items as $item): ?>
+                    <option value="<?= $item['menu_id'] ?>" <?= ($menu_id == $item['menu_id']) ? 'selected' : '' ?>><?= htmlspecialchars($item['menu_name']) ?></option>
+                <?php endforeach; ?>
+            </select>
+        </label>
+        <button type="submit">Filter</button>
+        <button type="button" class="reset-btn" onclick="window.location.href='sales_report.php'">Reset</button>
+    </form>
+
+    <div id="report-content">
+        <?php if (!empty($sales_data)): ?>
+            <table>
+                <tr>
+                    <th>Menu Item</th>
+                    <th>Provider</th>
+                    <th>Quantity Sold</th>
+                    <th>Total Sales (₹)</th>
+                </tr>
+                <?php foreach ($sales_data as $row): ?>
+                    <tr>
+                        <td><?= htmlspecialchars($row['menu_name']) ?></td>
+                        <td><?= htmlspecialchars($row['provider_name']) ?></td>
+                        <td><?= htmlspecialchars($row['quantity_sold']) ?></td>
+                        <td>₹<?= number_format($row['total_sales'], 2) ?></td>
+                    </tr>
+                <?php endforeach; ?>
+            </table>
+        <?php else: ?>
+            <p>No sales records found.</p>
+        <?php endif; ?>
+    </div>
+
+    <button class="download-btn" onclick="generatePDF()">📥 Download PDF</button>
+
+    <script>
+        async function generatePDF() {
+            const { jsPDF } = window.jspdf;
+            const doc = new jsPDF();
+
+            // Add Title
+            doc.setFontSize(18);
+            doc.text("Sales Report", 80, 20);
+
+            // Capture table
+            const reportElement = document.getElementById('report-content');
+            const canvas = await html2canvas(reportElement);
+            const imgData = canvas.toDataURL('image/png');
+
+            // Add table to PDF
+            doc.addImage(imgData, 'PNG', 10, 30, 190, 0);
+
+            // Footer
+            const today = new Date().toLocaleDateString();
+            doc.setFontSize(10);
+            doc.text("Generated on: " + today, 10, 285);
+
+            doc.save("sales_report.pdf");
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,94 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+}
+
+.main-content {
+    margin-left: 250px; 
+    padding: 20px;
+}
+
+.container {
+    width: 1000px;
+    height: 90%;
+    margin-left: 10px;
+    margin-left: 10%;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    font-size: 34px;
+    color: #d5175a;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.payments-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.payments-table th, .payments-table td {
+    text-align: left;
+    padding: 15px 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.payments-table th {
+    background-color: #f8f9fa;
+    color: #333;
+    font-weight: bold;
+}
+
+.payments-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.payments-table tr:hover {
+    background-color: #f1f1f1;
+}
+
+.payments-table td {
+    color: #555;
+}
+
+.action-btn {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+    margin-right: 5px;
+    text-transform: uppercase;
+}
+
+.request-btn {
+    background-color: #d22668;
+    color: #fff;
+}
+
+.status {
+    font-weight: bold;
+    color: #d5175a;
+}
+
+footer {
+    text-align: center;
+    background-color: #D81B60;
+    color: #fff;
+    padding: 10px 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+footer p {
+    margin: 0;
+    font-size: 14px;
+}

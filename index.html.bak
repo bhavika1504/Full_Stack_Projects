@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiffins by Naari</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Bootstrap for Carousel -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+     
+    
+    
+
+    <!-- Home Section -->
+    <section id="home">
+        <div class="hero">
+            <h1>Welcome to Tiffins by Naari</h1>
+            <p>Fresh and healthy meals delivered to your doorstep.</p>
+            <div class="cta-wrapper">
+                <a href="#menu" class="cta-btn" id="menu">Browse Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carousel Section -->
+    <div id="customCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="images/THAALI.png" class="carousel-img" alt="Delicious Thaali">
+            </div>
+            <div class="carousel-item">
+                <img src="images/DAL_RICE.png" class="carousel-img" alt="Dal and Rice">
+            </div>
+            <div class="carousel-item">
+                <img src="images/IDLI.png" class="carousel-img" alt="Idli and Chutney">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#customCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#customCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+<br>
+<br>
+    <!-- Why Us Section -->
+    <section id="why-us">
+        <div class="container">
+            <h2>Why Choose Us?</h2>
+            <div class="features">
+                <div class="feature">
+                    <h3>Locations</h3>
+                    <p>We deliver meals across Mumbai, including Andheri, Bandra, Lower Parel, and Churchgate.</p>
+                </div>
+                <div class="feature">
+                    <h3>Fresh Ingredients</h3>
+                    <p>We procure high-quality ingredients daily to ensure your meals are fresh and wholesome.</p>
+                </div>
+                <div class="feature">
+                    <h3>Hygienic Packaging</h3>
+                    <p>We use disposable, BPA-free, microwave-friendly containers while maintaining top hygiene standards.</p>
+                </div>
+                <div class="feature">
+                    <h3>Customizable Meals</h3>
+                    <p>With our E-menu feature, customize your meal to match your preferences!</p>
+                </div>
+                <div class="feature">
+                    <h3>Dietician-designed Meals</h3>
+                    <p>Our meals are crafted with inputs from expert dieticians for a nutritious and tasty experience.</p>
+                </div>
+                <div class="feature">
+                    <h3>Flexible Ordering</h3>
+                    <p>Order or cancel meals easily with our user-friendly platform.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <br>
+    <br>
+    <!-- Feedback Section -->
+    <section id="feedback">
+        <div class="container">
+            <h2>Feedback</h2>
+            <div class="testimonials">
+                <div class="testimonial">
+                    <p>"Yummy Tiffins is brilliantly conceived and provides home-like food at the workplace."</p>
+                    <p class="author">Dr. Vihor Pardasani, Neurologist</p>
+                </div>
+                <div class="testimonial">
+                    <p>"The customized meals are healthy, hygienic, and absolutely delicious!"</p>
+                    <p class="author">Mugdha Chaphekar, TV Actress</p>
+                </div>
+                <div class="testimonial">
+                    <p>"Simple, not oily or spicy, yet tasty. A great option for late work nights."</p>
+                    <p class="author">Arshad R, HR Manager</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Tiffins by Naari. All rights reserved.</p>
+    </footer>
+
+    <!-- Bootstrap Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

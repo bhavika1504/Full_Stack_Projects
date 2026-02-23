@@ -1,0 +1,115 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fff5f8; /* Light pinkish background */
+    color: #430b24; /* Deep maroon text */
+}
+
+/* Container */
+.order-confirmation-container {
+    width: 90%;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #ffffff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+/* Heading Styles */
+h2 {
+    text-align: center;
+    color: #D81B60; /* Bold pink */
+    font-weight: bold;
+}
+
+h3 {
+    color: #9c184f; /* Darker pink */
+    border-bottom: 2px solid #430b24; /* Deep maroon */
+    padding-bottom: 5px;
+}
+
+/* Order Summary & Customer Details */
+.order-summary, .customer-details {
+    margin-bottom: 20px;
+    padding: 15px;
+    background: #fde8ef; /* Soft pink */
+    border-radius: 5px;
+    border-left: 4px solid #D81B60;
+}
+
+.order-summary p, .customer-details p {
+    margin: 8px 0;
+    font-size: 16px;
+    color: #430b24;
+}
+
+/* Table for Order Items */
+.order-items table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.order-items th, .order-items td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+.order-items th {
+    background-color: #D81B60; /* Bold pink */
+    color: #ffffff;
+}
+
+.order-items td {
+    background-color: #fff0f5; /* Very light pink */
+    color: #430b24;
+}
+
+.order-items tr:nth-child(even) td {
+    background-color: #fbe3ec; /* Lighter pink for contrast */
+}
+
+/* Order Actions (Buttons) */
+.order-actions {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.btn-primary {
+    display: inline-block;
+    background: #D81B60; /* Primary Pink */
+    color: #ffffff;
+    padding: 12px 20px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: 0.3s ease-in-out;
+    border: none;
+}
+
+.btn-primary:hover {
+    background: #9c184f; /* Darker pink */
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .order-confirmation-container {
+        width: 95%;
+        padding: 15px;
+    }
+
+    .order-items th, .order-items td {
+        padding: 8px;
+        font-size: 14px;
+    }
+
+    .btn-primary {
+        padding: 10px 16px;
+        font-size: 14px;
+    }
+}

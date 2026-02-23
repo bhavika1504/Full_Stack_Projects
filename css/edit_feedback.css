@@ -1,0 +1,61 @@
+/* Reset margin/padding for header */
+header {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+/* Center the form */
+.container {
+    width: 40%;
+    background: white;
+    padding: 20px;
+    margin: 50px auto; /* Centers the form */
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Improve form input fields */
+input[type="number"], textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Button styling */
+button, .cancel-button {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+}
+
+/* Update Feedback Button */
+button {
+    background-color: #D81B60;
+    color: white;
+    font-weight: bold;
+}
+
+/* Cancel Button */
+.cancel-button {
+    background-color: #b0b0b0;
+    text-decoration: none;
+    text-align: center;
+    color: black;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+/* Improve responsiveness */
+@media (max-width: 768px) {
+    .container {
+        width: 90%;
+    }
+}

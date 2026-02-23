@@ -1,0 +1,102 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FCE4EC; 
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 80%;
+    height: 80%;
+    margin: 20px 20px 50px 160px; 
+    background: #fff; 
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+h1{
+    font-size: 44px;
+    font-weight: 900;
+    text-align: center;
+    color: #db1f64;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+
+}
+h1, h2 {
+    text-align: center;
+    color: #D81B60;
+    margin-bottom: 20px;
+
+}
+h2{
+    font-size: 44px;
+    margin-top: 10px;
+
+}
+/* Order Details Table */
+.order-details, .order-items {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.order-details th, .order-details td,
+.order-items th, .order-items td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+.order-details th, .order-items th {
+    background: #D81B60; /* Deep pink */
+    color: white;
+    font-weight: bold;
+}
+
+.order-details td, .order-items td {
+    background: #FCE4EC; /* Soft pink */
+    color: #333;
+}
+
+/* Centered Back Button */
+.button-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.btn {
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: 0.3s;
+    text-align: center;
+    display: inline-block;
+}
+
+.btn-danger {
+    background: #C2185B; /* Dark pink */
+    color: white;
+    border: none;
+}
+
+.btn-danger:hover {
+    background: #AD1457; /* Slightly darker */
+}
+
+footer {
+    background-color: #D81B60;
+    color: #fff;
+    text-align: center;
+    padding: 1rem 0;
+    position: fixed; /* Keep footer fixed */
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}
+
+.footer-container p {
+    margin-bottom: 0;
+    font-size: 1rem;
+}

@@ -1,0 +1,88 @@
+/* General body styling */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f9fa;
+
+    /* Make the body take full height */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Container for the main content */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+
+    /* Allows content to grow but keeps footer at bottom */
+    flex: 1;
+}
+
+/* Add Vacation form section */
+#add-vacation {
+    margin-bottom: 30px;
+}
+
+#add-vacation h2 {
+    text-align: center;
+    color: #D81B60;
+}
+
+form {
+    width: 1000px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+form label {
+    display: block;
+    margin-bottom: 10px;
+    color: #444;
+    font-size: 25px;
+}
+
+form input {
+    width: 100%;
+    font-size: 25px;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+}
+.heading1{
+    color: #E91E63;
+    text-align: center;
+    font-size: 50px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.action-btn {
+    background-color: #D81B60;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 30px;
+    transition: background-color 0.3s;
+}
+
+.action-btn:hover {
+    background-color: #B71C5D;
+}
+
+/* Footer Styling - Always at Bottom */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #D81B60;
+    color: white;
+    margin-top: auto; /* Push footer to the bottom */
+}

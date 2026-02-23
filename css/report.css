@@ -1,0 +1,170 @@
+body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f9fa;
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            display: flex;
+        }
+
+        .sidebar {
+            width: 250px;
+            background-color: #D81B60;
+            color: white;
+            height: 100vh;
+            position: fixed;
+            left: 0;
+            top: 0;
+            padding-top: 20px;
+        }
+
+        .main-content {
+            margin-left: 250px;
+            padding: 20px;
+            height: 100vh;
+            width: calc(100% - 250px);
+            background: #fff;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        h1 {
+            text-align: center;
+            color: #D81B60;
+            margin-bottom: 40px;
+            font-size: 50px;
+            margin-top: 5px;
+        }
+
+        .filters {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+            background: #fff;
+            padding: 15px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+
+        .filters label {
+            font-weight: bold;
+            color: #333;
+        }
+
+        .filters select, 
+        .filters input, 
+        .filters button {
+            padding: 8px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        .report-container {
+            background: #ffe6ee;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            width: 90%;
+            margin: auto;
+        }
+
+        .table-container {
+            max-height: 300px;
+            overflow-y: auto;
+            border-radius: 5px;
+            border: 1px solid #ddd;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #fff;
+        }
+
+        th, td {
+            padding: 12px;
+            border: 1px solid #ddd;
+            text-align: center;
+        }
+
+        th {
+            background-color: #D81B60;
+            color: white;
+        }
+
+        tr:hover {
+            background-color: #f1f1f1;
+        }
+
+        /* Download Button as an Icon */
+        .icon-btn {
+            background: none;
+            border: none;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px; /* Adjust size for better UI */
+            padding: 10px;
+            margin: 10px; /* Better spacing */
+            transition: transform 0.2s ease-in-out;
+        }
+        
+        .icon-btn i {
+            color: #d9534f; /* Red for PDF, can change */
+            transition: color 0.3s;
+        }
+        
+        /* Change color on hover */
+        .icon-btn:hover i {
+            color: #b52b27;
+            transform: scale(1.2);
+        }
+        
+        /* Align buttons properly */
+        .download-buttons {
+            display: flex;
+            gap: 15px; /* Space between buttons */
+            justify-content: flex-end;
+            margin: -50px 5px 10px 10px;
+            padding-right: 20px;
+        }
+        
+
+        /* Back Button */
+        .back-btn {
+            display: block;
+            width: 200px;
+            margin: 20px 20px 80px 500px;
+            padding: 10px;
+            background-color: #D81B60;
+            color: white;
+            text-align: center;
+            font-size: 16px;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+        }
+
+        .back-btn:hover {
+            background-color: #C2185B;
+        }
+
+        footer {
+    text-align: center;
+    background-color: #D81B60;
+    color: #fff;
+    padding: 10px 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+footer p {
+    margin: 0;
+    font-size: 14px;
+}

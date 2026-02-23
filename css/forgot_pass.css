@@ -1,0 +1,179 @@
+/* General Reset */
+html, body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    position: relative;
+}
+
+/* Body Styling */
+body::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('bgImage2.png');
+    background-size:cover;
+    background-position: center;
+    filter: blur(8px); 
+    z-index: -1; 
+}
+
+
+.container {
+    background-color: rgba(255, 255, 255, 0.6); 
+    max-width: 600px; /* Set the maximum width for the form */
+    margin: 50px auto; 
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease; /* Add subtle animation */
+}
+
+/* Hover effect for the form */
+.container:hover {
+    transform: translateY(-10px); /* Lift the form slightly on hover */
+}
+
+button {
+    font-size: 35px;
+    padding: 10px 20px;
+}
+
+h2 {
+    font-size: 44px;
+    color: #D81B60; /* Vibrant pink */
+    margin-bottom: 1.5rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.form-label {
+    font-size: 20px;
+    color: #333333;
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+input[type="email"], input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 1.5rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease; /* Add focus transition */
+}
+
+.password-container {
+    position: relative;
+    width: 100%;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 15px;
+    top: 35%;
+    transform: translateY(-50%);
+    color: #888;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+/* Focus effect for inputs */
+input[type="email"]:focus, input[type="password"]:focus {
+    border-color: #D81B60; /* Vibrant pink border */
+    outline: none;
+    box-shadow: 0 0 8px rgba(216, 27, 96, 0.3); /* Glow effect */
+}
+
+/* Style the user_type dropdown */
+select[name="user_type"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 1.5rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease; /* Add focus transition */
+    background-color: #fff;
+}
+
+/* Focus effect for user_type dropdown */
+select[name="user_type"]:focus {
+    border-color: #D81B60; /* Vibrant pink border on focus */
+    outline: none;
+    box-shadow: 0 0 8px rgba(216, 27, 96, 0.3); /* Glow effect */
+}
+
+/* Dropdown Arrow Customization */
+select[name="user_type"] option {
+    padding: 10px;
+    font-size: 22px;
+}
+
+/* Label Styling for better alignment */
+label[for="user_type"] {
+    font-size: 16px;
+    color: #333;
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.error {
+    color: red;
+    font-size: 14px;
+}
+
+/* Password toggle checkbox style */
+input[type="checkbox"] {
+    margin-left: 10px;
+}
+
+button[type="submit"] {
+    background-color: #D81B60; /* Vibrant pink */
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 30px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    padding-top: 10px;
+}
+
+/* Hover effect for the submit button */
+button[type="submit"]:hover {
+    background-color: #390919; /* Light pink */
+    color: #D81B60;
+    transform: scale(1.05); /* Slight scale effect on hover */
+}
+
+
+@media screen and (max-width: 768px) {
+    .form-container {
+        width: 90%; /* Make form responsive on smaller screens */
+    }
+}
+
+footer {
+    background-color: #D81B60;
+    color: #fff;
+    text-align: center;
+    padding: 1rem 0;
+    position: fixed; /* Keep footer fixed */
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}
+
+.footer-container p {
+    margin-bottom: 0;
+    font-size: 1rem;
+}

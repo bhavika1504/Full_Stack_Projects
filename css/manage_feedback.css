@@ -1,0 +1,154 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f9fa;
+}
+
+.container {
+    padding: 20px;
+    background: #ffffff;
+    margin-left: 290px;
+    margin-top: 20px;
+    margin-bottom: 70px;
+    margin-right:10px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    height: auto;
+    width: 80%;
+    overflow-y: auto;
+}
+h1{
+    font-size: 44px;
+    font-weight: 900;
+    text-align: center;
+    color: #db1f64;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+.delete-btn {
+    background-color: #ff4d4d; 
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-block;
+    text-align: center;
+}
+
+
+.delete-btn:hover {
+    background-color: #cc0000; 
+    transform: scale(1.05);
+    box-shadow: 0 4px 6px rgba(255, 0, 0, 0.2);
+}
+
+
+.delete-btn:active {
+    background-color: #990000;
+    transform: scale(0.98);
+}
+
+
+.feedback-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    overflow-y: auto;
+    height: 80%;
+}
+
+.feedback-table th, .feedback-table td {
+    text-align: center;
+    font-size: 18px;
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+.feedback-table th {
+    background-color: #e91e63;
+    color: #ffffff;
+}
+
+.feedback-table tr:hover {
+    background-color: #f9f9f9;
+}
+
+.feedback-table .actions button {
+    border: none;
+    padding: 8px 12px;
+    font-size: 14px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.feedback-table .actions .view-btn {
+    background-color: #007bff;
+    color: #ffffff;
+    margin-right: 5px;
+}
+
+.feedback-table .actions .view-btn:hover {
+    background-color: #0056b3;
+}
+
+.feedback-table .actions .delete-btn {
+    background-color: #dc3545;
+    color: #ffffff;
+}
+
+.feedback-table .actions .delete-btn:hover {
+    background-color: #a71d2a;
+}
+
+.feedback-table .actions .resolve-btn {
+    background-color: #28a745;
+    color: #ffffff;
+}
+
+.feedback-table .actions .resolve-btn:hover {
+    background-color: #1e7e34;
+}
+
+
+.rating {
+    font-size: 16px;
+    color: gold;
+}
+
+.rating span {
+    color: lightgray;
+}
+
+footer {
+    text-align: center;
+    background-color: #D81B60;
+    color: #fff;
+    padding: 10px 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+footer p {
+    margin: 0;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    .feedback-table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+    }
+}

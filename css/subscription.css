@@ -1,0 +1,195 @@
+/* General Styling */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    background: #FCE4EC; /* Light pink background */
+    color: #333;
+    padding-bottom: 60px; /* Prevent overlap with footer */
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 20px auto;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    padding: 20px;
+}
+
+/* Headings */
+h2, h3 {
+    text-align: center;
+    color: #D81B60; /* Vibrant pink for headings */
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 28px;
+    border-bottom: 2px solid #D81B60;
+    padding-bottom: 10px;
+}
+
+h3 {
+    font-size: 22px;
+}
+
+/* Subscription Options Section */
+.subscription-options {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+}
+
+.option-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    width: 30%;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.option-card h3 {
+    color: #D81B60;
+    margin-bottom: 10px;
+}
+
+.option-card p {
+    font-size: 14px;
+    color: #333;
+    margin: 5px 0;
+}
+
+.option-card button {
+    margin-top: 10px;
+    padding: 8px 16px;
+    background: #D81B60;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.option-card button:hover {
+    background: #C2185B;
+}
+
+/* View Buttons Section */
+.view-buttons {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.view-buttons button {
+    margin: 5px 10px;
+    padding: 8px 16px;
+    font-size: 14px;
+    background: #D81B60;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.view-buttons button:hover {
+    background: #C2185B;
+}
+
+/* Tables Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px 15px;
+    text-align: center;
+}
+
+th {
+    background-color: #F48FB1; /* Soft pink */
+    font-weight: bold;
+    color: #581434;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+td {
+    background-color: #fefefe;
+}
+
+/* Button Styling */
+.action-btn, .payment-btn {
+    padding: 8px 16px;
+    font-size: 14px;
+    color: #fff;
+    background-color: #D81B60; /* Vibrant pink */
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.action-btn:hover, .payment-btn:hover {
+    background-color: #C2185B; /* Deeper pink */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Section Containers */
+.subscription-details-container, .vacation-history-container {
+    display: none; /* Initially hidden */
+    margin-top: 20px;
+}
+
+/* Footer Styling */
+footer {
+    background-color: #D81B60;
+    color: #fff;
+    text-align: center;
+    padding: 1rem 0;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}
+
+footer p {
+    margin: 0;
+    font-size: 1rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        width: 95%;
+    }
+
+    table th, table td {
+        padding: 8px;
+        font-size: 12px;
+    }
+
+    .action-btn, .payment-btn {
+        padding: 6px 12px;
+        font-size: 12px;
+    }
+
+    .option-card {
+        width: 90%;
+        margin-bottom: 15px;
+    }
+
+    .subscription-options {
+        flex-direction: column;
+        align-items: center;
+    }
+}

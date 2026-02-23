@@ -1,0 +1,173 @@
+/* General Styling for Manage Menu */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background-color: #FCE4EC;
+    color: #333;
+    overflow-x: hidden; 
+}
+
+.container {
+    width: 90%;
+    margin-left: 280px;
+    margin-right: 20px;
+    margin-top: 20px;
+    margin-bottom: 40px;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    overflow-x: auto; /* Enable horizontal scrolling for overflowing content */
+}
+
+h1{
+    font-size: 44px;
+    font-weight: 900;
+    text-align: center;
+    color: #db1f64;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+.add-dish-btn {
+    position: absolute;
+    top: 40px;
+    right: 150px;
+    background-color: #D81B60;
+    color: white;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 20px;
+    text-decoration: none;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.add-dish-btn:hover {
+    background-color: #B71550;
+    transform: scale(1.1);
+}
+
+.menu-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: auto; 
+}
+
+.menu-table th, 
+.menu-table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    font-size: 18px;
+    text-align: center;
+    white-space: nowrap; /* Prevents text from wrapping */
+}
+
+.menu-table th {
+    background-color: #D81B60;
+    color: white;
+    font-weight: bold;
+}
+
+.menu-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.menu-table tr:hover {
+    background-color: #FFEFF7;
+}
+
+/* Action Buttons */
+.menu-table .action-btn {
+    display: inline-block;
+    padding: 6px 12px;
+    color: #fff;
+    border: none;
+    margin: 5px;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.menu-table .view-btn {
+    background-color: #C2185B;
+}
+.menu-table .edit-btn {
+    background-color: #FFB300;
+}
+.menu-table .delete-btn {
+    background-color: #D32F2F;
+}
+
+.menu-table .view-btn:hover {
+    background-color: #9C1445;
+}
+.menu-table .edit-btn:hover {
+    background-color: #FB8C00;
+}
+.menu-table .delete-btn:hover {
+    background-color: #B71C1C;
+}
+
+/* Navigation Buttons */
+.nav-buttons {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.nav-buttons a {
+    font-size: 16px;
+    font-weight: bold;
+    color: #D81B60;
+    text-decoration: none;
+    padding: 10px 20px;
+    background-color: #fff;
+    border: 2px solid #D81B60;
+    border-radius: 6px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+footer {
+    text-align: center;
+    background-color: #D81B60;
+    color: #fff;
+    padding: 10px 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+footer p {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .container {
+        width: 95%;
+    }
+}
+
+@media (max-width: 768px) {
+    .menu-table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    .menu-table th, .menu-table td {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .menu-table .action-btn {
+        padding: 4px 10px;
+        font-size: 12px;
+    }
+}

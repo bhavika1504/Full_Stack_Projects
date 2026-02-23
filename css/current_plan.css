@@ -1,0 +1,121 @@
+/* General body styling */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f9fa;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Main content container */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    flex-grow: 1; /* Ensures content expands without pushing footer */
+    overflow-x: auto;
+}
+
+/* Heading styling */
+.heading1 {
+    color: #E91E63;
+    text-align: center;
+    font-size: 50px;
+    margin: 10px 0;
+}
+
+/* Subscription details section */
+#current-plan {
+    margin-bottom: 30px;
+}
+
+#current-plan h2 {
+    text-align: center;
+    color: #D81B60;
+}
+
+/* Scrollable table container */
+.table-container {
+    max-height: 600px; /* Set a height limit for scrolling */
+    overflow-y: auto; /* Enable vertical scrolling */
+    border: 1px solid #ddd;
+}
+
+/* Subscription details table */
+.subscription-details-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.subscription-details-table th,
+.subscription-details-table td {
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #ddd;
+    white-space: nowrap; /* Prevents text wrapping */
+}
+
+.subscription-details-table th {
+    background-color: #f1f1f1;
+    position: sticky;
+    top: 0;
+    z-index: 2;
+}
+
+/* Action Buttons */
+.action-btn {
+    background-color: #D81B60;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s;
+}
+
+.action-btn:hover {
+    background-color: #B71C5D;
+}
+
+#back-btn {
+    display: block;
+    margin: 20px auto;
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    background-color: #D81B60;
+    color: #fff;
+    padding: 10px 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+footer p {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .heading1 {
+        font-size: 35px;
+    }
+
+    .subscription-details-table th, 
+    .subscription-details-table td {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    .action-btn {
+        font-size: 12px;
+        padding: 8px 15px;
+    }
+}

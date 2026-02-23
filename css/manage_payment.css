@@ -1,0 +1,112 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background-color: #FCE4EC;
+    color: #333;
+    overflow-x: hidden; 
+}
+
+.container {
+    width: 85%;
+    margin-left: 280px;
+    margin-right: 10px;
+    margin-top: 20px;
+    margin-bottom: 40px;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    overflow-x: auto; /* Enable horizontal scrolling for overflowing content */
+}
+
+h1{
+    font-size: 44px;
+    font-weight: 900;
+    text-align: center;
+    color: #db1f64;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.table-container {
+    width: 100%;
+    max-width: 100%;
+
+    max-height: 500px; /* Adjust height as needed */
+    overflow-y: auto; /* Enables vertical scrolling */
+    border: 1px solid #ddd; /* Optional: Adds a border */
+}
+
+.payments-table {
+    width: 100%;
+    min-width: 900px; /* Ensures table does not shrink too much */
+    border-collapse: collapse;
+}
+
+.payments-table th, .payments-table td {
+    text-align: left;
+    padding: 10px 15px;
+    font-size: 18px;
+    border-bottom: 1px solid #ddd;
+}
+
+.payments-table th {
+    background-color: #f8f9fa;
+    color: #333;
+    font-weight: bold;
+}
+
+.payments-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.payments-table tr:hover {
+    background-color: #f1f1f1;
+}
+
+.payments-table td {
+    color: #555;
+}
+
+.action-btn {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+    margin-right: 5px;
+    text-transform: uppercase;
+}
+
+.view-btn {
+    background-color: #007bff;
+    color: #fff;
+}
+
+.resolve-btn {
+    background-color: #28a745;
+    color: #fff;
+}
+
+.delete-btn {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+.action-btn:hover {
+    opacity: 0.8;
+}
+
+footer {
+    text-align: center;
+    background-color: #D81B60;
+    color: #fff;
+    padding: 10px 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+footer p {
+    margin: 0;
+    font-size: 14px;
+}

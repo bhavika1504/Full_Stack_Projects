@@ -1,0 +1,240 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background-color: #FCE4EC;
+    color: #333;
+    overflow-x: hidden; 
+}
+
+.container {
+    width: 90%;
+    margin-left: 280px;
+    margin-right: 20px;
+    margin-top: 20px;
+    margin-bottom: 40px;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    overflow-x: auto; /* Enable horizontal scrolling for overflowing content */
+}
+
+h1{
+    font-size: 44px;
+    font-weight: 900;
+    text-align: center;
+    color: #db1f64;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* Titles */
+h1, h2 {
+    text-align: center;
+    color: #D81B60;
+    font-weight: bold;
+}
+
+/* Menu Details */
+.menu-details {
+    width: 95%;
+    padding: 10px;
+    border-radius: 10px;
+    background: #FFF;
+    margin-bottom: 20px;
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    text-transform: uppercase;
+    border: 2px solid #D81B60;
+}
+
+.menu-details label {
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.menu-details input, .menu-details select, .menu-details textarea {
+    width: 90%;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #D81B60;
+    margin-bottom: 5px;
+    font-size: 16px;
+}
+
+/* Menu Items Table */
+.menu-items {
+    width: 80%;
+    border-radius: 10px;
+    margin: 20px 20px 20px 100px;
+    background: #FFF;
+    padding: 20px;
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+    overflow-x: auto; /* Ensures proper scrolling on smaller screens */
+}
+/* General Button Styling */
+button, .back-btn, .update-btn {
+    display: inline-block;
+    width: 150px;  /* Reduced width */
+    padding: 10px 0; /* Adjust padding */
+    font-size: 18px; /* Slightly smaller font */
+    font-weight: bold;
+    text-align: center;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+}
+
+/* Update Button */
+.update-btn {
+    background-color: #d9005b;
+    color: white;
+}
+
+/* Back Button */
+.back-btn {
+    background-color: #b33a3a;
+    color: white;
+    text-decoration: none;
+    line-height: 30px;
+}
+
+/* Hover Effects */
+.update-btn:hover {
+    background-color: #c00052;
+}
+
+.back-btn:hover {
+    background-color: #992f2f;
+}
+
+/* Button Container */
+.button-container-items {
+    display: flex;
+    justify-content: center;
+    gap: 15px; /* Reduce gap for better spacing */
+    margin-top: 15px; /* Reduce margin */
+}
+
+/* Editable Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #FFF;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+table, th, td {
+    border: 1px solid #D81B60;
+    padding: 12px;
+    font-size: 16px;
+    text-align: left;
+}
+
+th {
+    background: #D81B60;
+    color: white;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-align: left;
+}
+
+td {
+    position: relative;
+}
+
+td input, td textarea, td select {
+    width: 90%;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #D81B60;
+    font-size: 16px;
+    background: #FFF;
+}
+
+td textarea {
+    resize: vertical; /* Allows resizing but keeps it manageable */
+    min-height: 50px;
+}
+
+td input:focus, td textarea:focus, td select:focus {
+    outline: none;
+    border-color: #C2185B;
+    box-shadow: 0px 0px 5px rgba(216, 27, 96, 0.5);
+}
+
+/* Button Container */
+.button-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px; /* Spacing between buttons */
+}
+
+/* General Button Styling */
+button, .styled-button, .update-menu-items, .view-menu-link {
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+    text-decoration: none;
+    flex: 1; /* Make all buttons equal width */
+    max-width: 250px; /* Restrict button width */
+}
+
+/* Specific Button Colors */
+.styled-button {
+    background-color: #D81B60; /* Main Theme Color */
+}
+
+.button-container {
+    display: flex;
+    justify-content: center; /* Centers buttons horizontally */
+    gap: 20px; /* Adds space between the buttons */
+    margin-top: 50px;
+}
+
+.update-menu-items {
+    background-color: #ff9800;
+}
+
+.view-menu-link {
+    background-color: #b73a3a;
+    border: none;
+}
+
+
+/* Hover Effects */
+.styled-button:hover {
+    background-color: #C2185B;
+}
+
+.update-menu-items:hover {
+    background-color: #e68900;
+}
+
+.view-menu-link:hover {
+    background-color: #e60303;
+}
+
+footer {
+    text-align: center;
+    background-color: #D81B60;
+    color: #fff;
+    padding: 10px 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+footer p {
+    margin: 0;
+    font-size: 14px;
+}

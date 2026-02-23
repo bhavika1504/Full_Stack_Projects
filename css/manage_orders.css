@@ -1,0 +1,172 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background-color: #FCE4EC;
+    color: #333;
+    overflow-x: hidden; 
+}
+
+.container {
+    max-width: 90vw; /* Adjust width dynamically */
+    margin-left: 280px;
+    margin-right: 20px;
+    margin-top: 20px;
+    margin-bottom: 40px;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    overflow-x: auto; /* Enable horizontal scrolling for overflowing content */
+}
+
+h1{
+    font-size: 44px;
+    font-weight: 900;
+    text-align: center;
+    color: #db1f64;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+.orders-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    min-width: 1200px; /* Ensures table remains readable on smaller screens */
+}
+
+.orders-table th, .orders-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+.orders-table td {
+    height: 50px;
+}
+
+.orders-table th {
+    background-color: #D81B60;
+    color: white;
+}
+
+.orders-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* Button Styling */
+.orders-table .view-btn,
+.orders-table .confirm-btn,
+.orders-table .complete-btn,
+.orders-table .edit-btn,
+.orders-table .cancel-btn
+ {
+    padding: 6px 12px;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: bold;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.orders-table .view-btn {
+    background: #C2185B;
+}
+
+.orders-table .view-btn:hover {
+    background: #4e0528;
+    transform: scale(1.05);
+}
+.orders-table .edit-btn {
+    background: #E65100;
+}
+
+.orders-table .edit-btn:hover {
+    background: #b84701;
+    transform: scale(1.05);
+}
+.orders-table .cancel-btn {
+    background: #B71C1C;
+    
+}
+
+.orders-table .cancel-btn:hover {
+    background: #B71C1C;
+    transform: scale(1.05);
+}
+.orders-table .confirm-btn {
+    background: #4CAF50;
+}
+
+.orders-table .confirm-btn:hover {
+    background: #388E3C;
+    transform: scale(1.05);
+}
+
+.orders-table .complete-btn {
+    background: #8E24AA;
+}
+
+.orders-table .complete-btn:hover {
+    background: #6A1B9A;
+    transform: scale(1.05);
+}
+
+/* Make action buttons align properly */
+.orders-table td .action-buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Footer Styling */
+footer {
+    text-align: center;
+    background-color: #D81B60;
+    color: #fff;
+    padding: 10px 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+footer p {
+    margin: 0;
+    font-size: 14px;
+}
+.orders-table th:nth-child(1),
+.orders-table td:nth-child(1) {
+    width: 8%; /* Order ID */
+}
+
+.orders-table th:nth-child(2),
+.orders-table td:nth-child(2) {
+    width: 15%; /* Customer Name */
+}
+
+.orders-table th:nth-child(3),
+.orders-table td:nth-child(3) {
+    width: 25%; /* Address */
+}
+
+.orders-table th:nth-child(4),
+.orders-table td:nth-child(4) {
+    width: 12%; /* Order Date */
+}
+
+.orders-table th:nth-child(5),
+.orders-table td:nth-child(5) {
+    width: 10%; /* Total Price */
+}
+
+.orders-table th:nth-child(6),
+.orders-table td:nth-child(6) {
+    width: 10%; /* Status */
+}
+
+.orders-table th:nth-child(7),
+.orders-table td:nth-child(7) {
+    width: 20%; /* Actions */
+    text-align: center;
+}

@@ -1,0 +1,50 @@
+h1
+{
+    text-align: center;
+    font-weight: 900;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+}
+.container
+{
+    margin-left: 300px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+    width: 80%;
+}
+.btn-pink {
+    background-color: #e91e63; /* Pink shade */
+    color: white; /* White text */
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: background 0.3s ease-in-out;
+    width: 150px;
+    font-size: 20px;
+}
+
+.btn-pink:hover {
+    background-color: #c2185b; /* Darker pink on hover */
+}
+
+.btn-grey{
+    background-color: #76656b; /* Pink shade */
+    color: white; /* White text */
+    border: none;
+    padding: 10px 20px;
+    font-size: 20px;
+    border-radius: 5px;
+    transition: background 0.3s ease-in-out;
+}
+
+.btn-pink:hover {
+    background-color: #613848; /* Darker pink on hover */
+}
+
+input,label{
+    font-size: 18px;
+}
+.form-control{
+    height: 200px;
+}
+

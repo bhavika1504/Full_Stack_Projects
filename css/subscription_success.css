@@ -1,0 +1,63 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fce4ec;
+    margin: 0;
+    padding: 0;
+}
+
+.subscription-success-container {
+    max-width: 600px;
+    margin: 50px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+h2 {
+    color: #ec5f90;
+}
+
+.subscription-details {
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+.subscription-details p {
+    background: #fce4ec;
+    padding: 10px;
+    border-radius: 8px;
+    margin: 5px 0;
+}
+
+.subscription-actions {
+    margin-top: 20px;
+}
+
+.btn-primary, .btn-secondary {
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    display: inline-block;
+    margin: 10px;
+    font-weight: bold;
+}
+
+.btn-primary {
+    background: #ec5f90;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #d64978;
+}
+
+.btn-secondary {
+    background: #ddd;
+    color: #333;
+}
+
+.btn-secondary:hover {
+    background: #bbb;
+}
